@@ -89,9 +89,3 @@ Building web applications and Android mobile apps while continuously learning, e
 </div>
 
 ---
-
-<div align="center">
-
-### ✨ Always Learning, Always Building.
-
-</div>
