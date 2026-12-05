@@ -42,32 +42,11 @@ Building web applications and Android mobile apps while continuously learning, e
 
 <div align="center">
 
-#### Languages
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,java,py,xml&perline=8" alt="Languages" />
-
-#### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind&perline=8" alt="Frontend Technologies" />
-
-#### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,mysql&perline=8" alt="Backend and Database" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,java,py,xml,react,vite,tailwind,nodejs,supabase,mysql,androidstudio,git,github,vscode,figma,npm,vercel,cloudflare&perline=8" alt="Tech Stack" />
 
 <img src="https://img.shields.io/badge/Convex-EE342F?style=for-the-badge&logo=convex&logoColor=white" alt="Convex" />
 
-#### Mobile Development
-
-<img src="https://skillicons.dev/icons?i=androidstudio,java&perline=8" alt="Android Development" />
-
-#### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel,cloudflare&perline=7" alt="Tools and Platforms" />
-
 </div>
-
 ---
 
 ### 📊 GitHub Analytics
