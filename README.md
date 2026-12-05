@@ -3,7 +3,7 @@
 # Hi, I'm Princess Allysa Villareal
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8B949E&center=true&vCenter=true&width=480&lines=Aspiring+Developer;Building+web+and+mobile+projects;Learning+how+things+work+under+the+hood" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8B949E&center=true&vCenter=true&width=480&lines=Aspiring+Developer;Building+web+and+mobile+projects;Learning+how+things+actually+work" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -30,14 +30,13 @@
 
 ### About me
 
-I enjoy building web and mobile projects in my spare time while learning how things work under the hood.
+Building small web and mobile projects while learning how things actually work.
 
 <br/>
 
 Aspiring Developer  
 Learning by building  
-Web & Mobile Projects  
-Focused on simplicity and steady progress
+Web & Mobile Projects
 
 ---
 
