@@ -42,11 +42,15 @@ Building web applications and Android mobile apps while continuously learning, e
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,java,py,xml,react,vite,tailwind,nodejs,supabase,mysql,androidstudio,git,github,vscode,figma,npm,vercel,cloudflare&perline=8" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,java,py,react,vite,tailwind,nodejs,supabase,mysql,androidstudio,git,github,vscode,figma,npm,vercel,cloudflare&perline=7" alt="Tech Stack" />
+
+<br/><br/>
 
 <img src="https://img.shields.io/badge/Convex-EE342F?style=for-the-badge&logo=convex&logoColor=white" alt="Convex" />
+<img src="https://img.shields.io/badge/XML-005FAD?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
 
 </div>
+
 ---
 
 ### 📊 GitHub Analytics
