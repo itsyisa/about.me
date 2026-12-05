@@ -1,12 +1,8 @@
-<div align="center">
-
 # Hi, I'm Princess Allysa Villareal
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8B949E&center=true&vCenter=true&width=480&lines=Aspiring+Developer;Building+web+and+mobile+projects;Learning+how+things+actually+work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8B949E&vCenter=true&width=480&lines=Aspiring+Developer;Building+web+and+mobile+projects;Learning+how+things+actually+work" alt="Typing SVG" />
 </a>
-
-<br/>
 
 ### Connect with me
 
@@ -22,17 +18,15 @@
 
 Building small web and mobile projects while learning how things actually work.
 
-<br/>
-
-Aspiring Developer  
-Learning by building  
-Web & Mobile Projects
+- Aspiring Developer
+- Learning by building
+- Web & Mobile Projects
 
 ---
 
 ### Technologies
 
-#### Core Languages
+**Core Languages**  
 <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
@@ -42,7 +36,7 @@ Web & Mobile Projects
 <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/XML-0D1117?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
 
-#### Frameworks, Databases & Tools
+**Frameworks, Databases & Tools**  
 <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=white" alt="React" />
 <img src="https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
 <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
@@ -63,11 +57,17 @@ Web & Mobile Projects
 
 ### Contribution Streak
 
+<div align="center">
+
 <img src="https://streak-stats.demolab.com/?user=itsyisa&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+
+</div>
 
 ---
 
 ### Contribution Graph
+
+<div align="center">
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsyisa&bg_color=0D1117&color=8B949E&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=false&border_color=30363D" alt="Contribution Graph" />
 
