@@ -1,5 +1,3 @@
-# YSA
-
 **Full-Stack Developer | BSCS Student**
 
 Building web applications, digital platforms, and software projects.
@@ -10,7 +8,7 @@ Building web applications, digital platforms, and software projects.
 
 **Languages**
 
-![Languages](https://skillicons.dev/icons?i=html,css,js,ts,php,java,python)
+![Languages](https://skillicons.dev/icons?i=html,css,js,ts,php,java,python,xml)
 
 **Frontend**
 
@@ -18,7 +16,7 @@ Building web applications, digital platforms, and software projects.
 
 **Backend & Database**
 
-![Backend](https://skillicons.dev/icons?i=convex,supabase,laravel)
+![Backend](https://skillicons.dev/icons?i=convex,supabase)
 
 **Mobile Development**
 
@@ -27,17 +25,6 @@ Building web applications, digital platforms, and software projects.
 **Tools & Platforms**
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel,cloudflare)
-
----
-
-### Projects
-
-| Project | Description |
-|---|---|
-| [SevenMint](https://github.com/itsyisa/boosting-site) | SMM services marketplace |
-| [NekoPress](https://github.com/itsyisa/nekopress) | Anime news and publishing platform |
-| [Anidesk](https://github.com/itsyisa/anidesk) | Anime content management platform |
-| Melona | Short-form drama platform |
 
 ---
 
